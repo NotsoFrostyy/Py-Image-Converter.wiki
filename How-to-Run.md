@@ -1,1 +1,1 @@
-Run the shortcut called Image Converter DONT DELETE the dll folder or else the application will not work, the folder contains necessary files for the application to run
+Run image converter.exe inside of the Image Converter folder DONT DELETE any of the files inside of the folder or else the application will not work
