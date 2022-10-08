@@ -1,1 +1,1 @@
-.
+Run the shortcut called Image Converter DONT DELETE the dll folder or else the application will not work, the folder contains necessary files for the application to run
